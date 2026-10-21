@@ -1,0 +1,11 @@
+# No subir salidas ni copias de matrices; solo código, metadatos y evidencia pequeña.
+resultados/
+salidas/
+*.hdf5
+*.h5
+*.rds
+*.RData
+*.ok
+*.log
+__pycache__/
+.Rhistory
